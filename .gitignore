@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+dist/
+publish/
+publish-tmp/
+*.user
+.vs/
+.vscode/
+*.suo
+*.pdb
+
+# Test harness output
+ScrcpyStudio.Tests/shots/
+ScrcpyStudio.Tests/bin/
+ScrcpyStudio.Tests/obj/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

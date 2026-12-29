@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>ScrcpyStudio</AssemblyName>
+    <RootNamespace>ScrcpyStudio</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <AssemblyTitle>Scrcpy Studio</AssemblyTitle>
+    <Product>Scrcpy Studio</Product>
+    <Description>A friendly Windows desktop front-end for scrcpy.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\scrcpy.png" />
+    <Resource Include="Assets\app.ico" />
+  </ItemGroup>
+
+</Project>
