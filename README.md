@@ -48,7 +48,7 @@ That’s it. No installer, no admin rights, no separate scrcpy download, no .NET
 
 > **Requirements:** Windows 10 or Windows 11, 64-bit. A USB cable for the first connection with your phone.
 >
-> Prefer a single file? The release page also has the standalone `Scrcpy Studio.exe`; place it in the same folder as your scrcpy 5.2 files.
+> Prefer a single file? The release page also has the standalone **`ScrcpyStudio-v1.0.0-standalone.exe`** — rename it to `Scrcpy Studio.exe` and place it in the same folder as your existing scrcpy 5.2 files.
 
 ---
 
